@@ -1,0 +1,11 @@
+# Temporary files
+~$*
+*.tmp
+*.log
+
+# Scratch / build files
+pdf_text.txt
+
+# OS metadata
+.DS_Store
+Thumbs.db
